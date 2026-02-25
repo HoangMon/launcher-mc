@@ -1,0 +1,5 @@
+{
+  "name": "Minecraft WASM Launcher",
+  "description": "A high-performance Minecraft re-implementation launcher utilizing WebAssembly and WebGL technologies.",
+  "requestFramePermissions": []
+}
